@@ -5090,7 +5090,7 @@ const deck=(()=>{
   function enter(){html.classList.add("deckmode");if(!fine)html.classList.add("snap");list();requestAnimationFrame(()=>{const i=nearest();set(i);arrive(i);fitZoom();$("#hud").classList.add("show")})}
   function leave(){html.classList.remove("deckmode","snap");$("#hud").classList.remove("show");$("#rail").classList.remove("show");document.body.classList.remove("tone-dark","on-bleed")}
   /* keep the current stop pinned when the window, monitor or full-screen state changes */
-  let rz;addEventListener("resize",()=>{if(cur!=="concept")return;clearTimeout(rz);rz=setTimeout(()=>{list();const s=S[k];if(s)scrollTo(0,topOf(s));fitZoom()},120)});
+  let rz,rzW=innerWidth;addEventListener("resize",()=>{if(cur!=="concept")return;if(!fine&&innerWidth===rzW)return;rzW=innerWidth;clearTimeout(rz);rz=setTimeout(()=>{list();const s=S[k];if(s)scrollTo(0,topOf(s));fitZoom()},120)});
   return{enter,leave,go,goSec,list,refresh(){list();const i=Math.min(k,S.length-1);set(i);arrive(i);scrollTo(0,topOf(S[i]))}}
 })();
 
@@ -5173,7 +5173,7 @@ $$("#sov .st, #sov .sv-c").forEach(b=>b.onclick=()=>{const t=$(`#deck [data-scen
   new MutationObserver(chk).observe(slide,{attributes:true,attributeFilter:["class"]});reset();
 })();
 
-let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{intro.resize();film.build();paintAll();fogs();if(cur==="archive")drawArc()},200)});
+let rt,rtW=innerWidth;const rtCoarse=matchMedia("(pointer:coarse)").matches;addEventListener("resize",()=>{if(rtCoarse&&innerWidth===rtW)return;rtW=innerWidth;clearTimeout(rt);rt=setTimeout(()=>{intro.resize();film.build();paintAll();fogs();if(cur==="archive")drawArc()},200)});
 (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{film.build();intro.resize()});
 route();
 /* ================= v15 · Live key visuals (KV 01 Dots · 02 Rings · 03 Layers), redrawn from the Figma KVs (2026-11-22) =================
