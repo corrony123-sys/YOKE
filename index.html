@@ -3773,6 +3773,137 @@ section.bs.cover .cv-idx li{white-space:nowrap}
 
 /* v59 · profile: Core skills spans two rows so Education + This project stack on the left */
 @media(min-width:901px){.pf-g>section:nth-child(2){grid-row:span 2}}
+
+/* ===== v60 · phones ===== */
+@media (max-width:600px){
+/* --- Branding: section headers stack (number + title, then description) --- */
+.bs-top{grid-template-columns:auto minmax(0,1fr)!important;row-gap:8px!important}
+.bs-top .bs-d{grid-column:1/-1;max-width:none}
+.bs-top .bs-br{display:none}
+.cv-idx{grid-template-columns:repeat(4,minmax(0,1fr))!important;row-gap:14px!important}
+.scx{grid-template-columns:1fr!important}
+.kvpp .kvp{grid-template-columns:repeat(3,minmax(0,1fr))!important;height:auto!important;gap:8px!important}
+.kvpp .kvp-i{height:auto!important;aspect-ratio:3/5!important}
+.kvp-i>span{left:8px;right:8px;bottom:10px;font-size:12px}
+.gfxp .ygfx,.gfxp .gfx{grid-template-columns:repeat(2,minmax(0,1fr))!important;height:auto!important;gap:10px!important}
+.gfxp .ygfx>div{aspect-ratio:3/4;border-radius:16px}
+.gfxp .ygfx>div:nth-child(5){grid-column:1/-1;aspect-ratio:2/1}
+.ygfx .t{left:16px;top:14px}
+.ygfx .gx-in{inset:52px 14px 34px}
+.pi-w{grid-template-columns:1fr!important}
+.pi-st{min-height:300px}
+.pi-all{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+.api{grid-template-columns:1fr!important;gap:22px!important}
+.api-h{font-size:clamp(46px,14vw,66px)!important}
+.api-gs{grid-template-columns:1fr 1fr!important;gap:10px!important}
+.ap-g{flex-direction:column!important;align-items:flex-start!important;padding:16px!important;gap:6px!important}
+.ap-g span{margin-left:0!important;font-size:18px!important}
+.sh{grid-template-columns:1fr!important;gap:14px!important}
+section.bs.shw{height:auto!important;min-height:0!important}
+.gpx-geo,.geo-n{white-space:nowrap}
+.sh-st{height:min(118vw,540px)}
+.sh-rail{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important;overflow:visible!important}
+.sh-t .mk-s{min-height:0!important;aspect-ratio:4/3;flex:none!important}
+.sh-f figcaption{left:12px;bottom:12px;right:12px;font-size:18px;padding:8px 12px;flex-wrap:wrap}
+}
+@media (max-width:600px){
+/* --- Appendix: let every appendix page grow with its content --- */
+.apxv .apxv-item,html.pgm .view.on .apxv-item.pg{height:auto!important;min-height:0!important}
+.apxv .apxv-item>.apx-back{position:relative!important;inset:auto!important;min-height:0;padding:calc(var(--navh,56px) + 18px) 16px 40px!important;gap:14px!important}
+.apxv-ch,html.pgm .apxv-top{padding-left:20px!important;padding-right:20px!important}
+.apxv-ch .ch-no{font-size:120px!important;top:calc(var(--navh,56px) + 24px)!important;transform:none!important;opacity:.55}
+.apxv-ch ol{max-width:100%!important}
+.apxv-ch h2{font-size:clamp(38px,11vw,52px)!important}
+}
+@media (max-width:600px){
+#apxv-E .ab-ch{grid-template-columns:1fr!important;row-gap:10px}
+#apxv-E .ab-ch>*{min-width:0}
+#apxv-G .ab-row2{grid-template-columns:1fr!important;display:grid!important}
+#apxv-G .ab-map{width:100%!important;height:auto!important}
+#apxv-G .ab-les{display:grid!important;grid-template-columns:1fr 1fr;gap:10px 12px!important}
+#apxv-G .ab-les>b{grid-column:1/-1}
+#apxv-J .ia-l>li{grid-template-columns:1fr!important;row-gap:6px}
+#apxv-J .ia-l>li>b{writing-mode:horizontal-tb!important}
+#apxv-M .im-chain{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+#apxv-M .im-kpi ul{grid-template-columns:1fr 1fr!important}
+/* wide tables: keep their real size and scroll sideways */
+#apxv-H .ab-b,#apxv-I .ab-b{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-right:-16px;padding-right:16px}
+#apxv-H .jm{min-width:980px;grid-template-columns:96px minmax(0,1fr)!important;gap:8px 10px!important}
+#apxv-H .jm-row{grid-template-columns:repeat(8,minmax(0,1fr))!important;gap:6px!important}
+#apxv-H .jm-cv{min-height:90px}
+#apxv-I .sbp{min-width:780px}
+#apxv-H .ab-b::before,#apxv-I .ab-b::before{content:"옆으로 밀어서 보기 →";position:sticky;left:0;display:block;font-size:11.5px;color:var(--rain);margin-bottom:6px}
+}
+@media (max-width:600px){
+/* --- Prototype tab --- */
+section.pxv.pxm .pxm-bar{padding:0 12px;gap:8px}
+.pxm-bar>b{font-size:13px;white-space:nowrap}
+.pxm-bar>b small{display:none}
+.pxm-tabs button{white-space:nowrap;font-size:12px!important;padding:7px 11px!important}
+.pxm-app{grid-template-columns:minmax(0,1fr)!important;gap:0!important;padding:12px 12px 16px!important;justify-items:center}
+.pxm-note,.pxm-hint{display:none!important}
+.pxm-hold{height:100%!important;width:auto!important;max-width:100%;max-height:100%}
+}
+/* ===== Concept deck on phones ===== */
+@media (max-width:600px) and (max-aspect-ratio:1/1){
+/* the portrait type scale (a later desktop rule had shrunk it to 1vw) */
+:root{--u:min(2.35vw,1.15svh)}
+/* soft snapping, so slides taller than the screen can be read to the end */
+html.deckmode.snap{scroll-snap-type:y proximity!important}
+#deck .slide{scroll-snap-stop:normal!important}
+#deck .slide:is([data-t="The Gap"],[data-t="Hypothesis"],[data-t="Prototype"],[data-t="Reservation"],[data-t="One AI, two places"],[data-t="Service system"]){height:auto!important;min-height:100svh}
+#deck .slide:is([data-t="The Gap"],[data-t="Hypothesis"],[data-t="Prototype"],[data-t="Reservation"],[data-t="One AI, two places"],[data-t="Service system"])>.sb{flex:none!important}
+/* 02 The Gap */
+.gap-imgs{height:auto!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;margin-top:14px}
+.gap-imgs .gap-img{height:auto!important;aspect-ratio:3/4!important;transform:none!important}
+/* 05 Hypothesis: one card per row */
+.hys{grid-template-columns:1fr!important;grid-template-rows:none!important;height:auto!important;row-gap:12px!important}
+.hys>.hy{grid-row:auto!important;display:flex!important;flex-direction:column;gap:8px!important;padding:16px!important;top:auto!important}
+.hys>.hy .hy-n{font-size:30px!important}
+.hys>.hy .hy-if{font-size:13px!important;margin-top:4px!important}
+.hys>.hy .hy-then{font-size:16px!important}
+.hys>.hy .hy-ev b{font-size:24px!important}
+/* 11 Service journey: stations in two clean rows */
+#sov{grid-template-rows:none!important;grid-auto-rows:auto;row-gap:24px!important;height:auto!important;padding-bottom:0!important;align-self:center}
+/* 12 Journey detail · 21 Blueprint · 22 Layers: real size, swipe sideways */
+.sb:has(>.jd),.sb:has(>.bp),.sb:has(>.wh){overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;margin-right:calc(var(--mr)*-1);padding-right:var(--mr);display:block!important}
+.sb>.jd{min-width:900px;height:100%;grid-template-columns:96px minmax(0,1fr)!important}
+.sb>.bp{min-width:760px;height:100%}
+.sb>.wh{min-width:640px;height:100%}
+.sb:has(>.jd)::after,.sb:has(>.bp)::after,.sb:has(>.wh)::after{content:"← 옆으로 밀어서 보기 →";position:sticky;left:0;display:block;width:100%;text-align:center;font-size:11px;color:var(--rain);margin-top:4px}
+/* chapter titles stay on one line */
+.deck .chap-t b{font-size:min(calc(var(--u)*9),16vw)!important}
+/* 28 Prototype */
+.sb.pz{grid-template-columns:1fr!important;grid-template-rows:auto auto!important;gap:14px!important}
+.sb.pz .pz-stage{height:min(128vw,560px)}
+.sb.pz .pz-ren{aspect-ratio:4/5;height:auto!important}
+/* 34 Reservation */
+.sb.yaw{display:flex!important;flex-direction:column;gap:16px!important}
+.yaw .ya-g{position:static!important;inset:auto!important;width:100%!important;transform:none!important}
+.yaw .ya-hold{position:relative!important;height:min(150vw,640px)!important;width:auto!important;aspect-ratio:250/540;align-self:center}
+/* 45 One AI, two places */
+.ai2{grid-template-columns:1fr!important;row-gap:14px!important;height:auto!important}
+.ai2 .ai-p{height:auto!important;top:auto!important;transform:none!important}
+.ai2 .ai-core{justify-self:center}
+/* 44 Service system */
+.sb.xr{height:auto!important;gap:14px!important}
+.xr .xrow.c4{height:auto!important}
+.xr .xrow.c4>.m{height:auto!important;aspect-ratio:3/5}
+.xr #doms{position:static!important;height:auto!important}
+.wh-leg li>b{white-space:nowrap;flex:none}
+.hys>.hy .hy-if{text-align:left!important;align-self:start!important}
+.ai2 .ai-core{width:156px!important;height:156px!important;padding:14px;text-align:center}
+/* 51 Final film title below the nav */
+.ff-title{top:calc(var(--navh,56px) + 16px)!important}
+}
+/* short phones (SE, mini): a few dense slides grow instead of overlapping */
+@media (max-width:600px) and (max-aspect-ratio:1/1) and (max-height:760px){
+#deck .slide:is([data-t="Why a mirror"],[data-t="Discover & Request"],[data-t="Capsule hierarchy"],[data-t="Floor plan"],[data-t="Business & Data"]){height:auto!important;min-height:100svh}
+#deck .slide:is([data-t="Why a mirror"],[data-t="Discover & Request"],[data-t="Capsule hierarchy"],[data-t="Floor plan"],[data-t="Business & Data"])>.sb{flex:none!important}
+#deck .slide[data-t="Capsule hierarchy"] .sb>.fb{height:min(70vw,280px)!important;min-height:0}
+#deck .slide[data-t="Capsule hierarchy"] #rings{height:100%!important;width:auto!important;aspect-ratio:1/1;margin:0 auto}
+}
+
 </style><meta property="og:type" content="website">
 <meta property="og:title" content="YOKE — Style comes to you.">
 <meta property="og:description" content="입어 보고 싶은 옷이 나에게 다가오는 피팅 서비스 · 조유진 제품 UX 디자인 프로젝트">
@@ -5357,8 +5488,8 @@ window.YKapx=function(back){
   const view=document.querySelector(".apxv-view");if(!view)return;
   const items=[...view.querySelectorAll(".apxv-item")];
   const io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target,b=s.querySelector(".apx-back");
-    if(e.isIntersecting&&e.intersectionRatio>.3){if(!s.classList.contains("apx-go")){s.classList.add("apx-go");window.YKapx&&YKapx(b)}}
-    else if(!e.isIntersecting){s.classList.remove("apx-go")}}),{threshold:[0,.3,.6]});
+    if(e.isIntersecting&&(e.intersectionRatio>.3||e.intersectionRect.height>innerHeight*.3)){if(!s.classList.contains("apx-go")){s.classList.add("apx-go");window.YKapx&&YKapx(b)}}
+    else if(!e.isIntersecting){s.classList.remove("apx-go")}}),{threshold:[0,.1,.2,.3,.6]});
   items.forEach(s=>io.observe(s));
   view.addEventListener("click",e=>{const c=e.target.closest("[data-apxjump]");if(c){const t=document.getElementById("apxv-"+c.dataset.apxjump);if(t)scrollTo({top:t.getBoundingClientRect().top+scrollY,behavior:"smooth"})}});
   document.addEventListener("click",e=>{const a=e.target.closest("[data-goslide]");if(!a)return;e.preventDefault();const t=a.dataset.goslide;
@@ -5466,7 +5597,7 @@ window.YKapx=function(back){
   const view=document.querySelector('[data-view="branding"]');if(!view)return;
   view.querySelectorAll(".pop-c,.pop-w").forEach(el=>{const off=+(el.dataset.off||0);let k=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();[...c.textContent].forEach(ch=>{if(ch===" "){f.appendChild(document.createTextNode(" "));return}const sp=document.createElement("span");sp.className=el.classList.contains("pop-c")?"ypc":"ypw";sp.style.setProperty("--i",off+k++);sp.textContent=ch;f.appendChild(sp)});c.replaceWith(f)}else if(c.nodeType===1&&c.tagName!=="BR")walk(c)})};walk(el)});
   view.querySelectorAll(".pop-s").forEach(el=>{const off=+(el.dataset.off||0);[...el.querySelectorAll("svg")].forEach((s,i)=>s.style.setProperty("--i",off+i))});
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.42)e.target.classList.add("in");else if(!e.isIntersecting)e.target.classList.remove("in")}),{threshold:[0,.42,.6]});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&(e.intersectionRatio>.42||e.intersectionRect.height>innerHeight*.42))e.target.classList.add("in");else if(!e.isIntersecting)e.target.classList.remove("in")}),{threshold:[0,.1,.2,.3,.42,.6]});
   view.querySelectorAll(".bs").forEach(b=>io.observe(b));
   view.querySelectorAll("[data-car]").forEach(st=>{
     const sec=st.closest(".bs"),fs=[...st.querySelectorAll(".sy-f,.sh-f")];
